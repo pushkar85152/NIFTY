@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=affe2eae-7058-46d3-98f2-f119275fcb78
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NIFTY BANKNIFTY – Index Study &amp; Market Education on Telegram</title>
+<meta name="description" content="Join NIFTY BANKNIFTY on Telegram to learn index study, option chain basics, support and resistance and risk management in simple language.">
+<link rel="icon" href="https://iili.io/oTbNIyl.jpg">
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1725905689246544');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1725905689246544&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0c1815;
+  --panel:#12231f;
+  --panel-2:#162b26;
+  --line:#23403a;
+  --teal:#2dd4bf;
+  --teal-deep:#14b8a6;
+  --sage:#b7d3c3;
+  --text:#e6f1ea;
+  --muted:#93aba0;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:'Sora',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;
+  line-height:1.65;
+  -webkit-text-size-adjust:100%;
+  background-image:
+    linear-gradient(rgba(45,212,191,.045) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(45,212,191,.045) 1px,transparent 1px);
+  background-size:36px 36px;
+}
+.wrap{width:100%;max-width:760px;margin:0 auto;padding:0 20px}
+.mono{font-family:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+a{color:inherit}
+
+/* top bar */
+.bar{border-bottom:1px solid var(--line);background:rgba(12,24,21,.9)}
+.bar .wrap{display:flex;justify-content:space-between;align-items:center;gap:10px;padding-top:10px;padding-bottom:10px;font-size:12px;color:var(--muted)}
+.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-right:8px}
+
+/* hero */
+.hero{padding:40px 0 30px;text-align:center}
+.logo{
+  width:108px;height:108px;border-radius:24px;object-fit:cover;
+  border:1.5px solid var(--teal);background:var(--panel);
+  box-shadow:0 0 0 6px rgba(45,212,191,.1),0 14px 40px rgba(45,212,191,.14);
+}
+h1{font-size:clamp(30px,8vw,46px);line-height:1.15;margin:20px 0 10px;color:var(--text);letter-spacing:.5px}
+.sub{color:var(--muted);font-size:clamp(15px,4vw,17px);max-width:520px;margin:0 auto}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:18px}
+.chip{
+  font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  font-size:12.5px;color:var(--sage);border:1px solid var(--line);
+  background:var(--panel);padding:6px 12px;border-radius:8px;
+}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:10px;
+  margin-top:26px;padding:16px 34px;min-height:54px;
+  background:linear-gradient(135deg,#5eead4,#2dd4bf 55%,#14b8a6);
+  color:#062723;font-weight:700;font-size:17px;text-decoration:none;
+  border-radius:14px;
+  box-shadow:0 10px 28px rgba(45,212,191,.25);
+  transition:transform .15s ease,box-shadow .15s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(45,212,191,.35)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn svg{width:22px;height:22px;flex:none}
+.note{margin-top:14px;color:var(--muted);font-size:13px}
+
+/* sections */
+section{padding:30px 0}
+h2{font-size:clamp(22px,5.6vw,29px);text-align:center;margin-bottom:8px;color:var(--text)}
+.lead{text-align:center;color:var(--muted);max-width:540px;margin:0 auto 24px;font-size:15px}
+
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+.card{
+  background:linear-gradient(180deg,var(--panel-2),var(--panel));
+  border:1px solid var(--line);border-left:3px solid var(--teal);
+  border-radius:12px;padding:18px 20px;
+}
+.card h3{font-size:16.5px;color:var(--teal);margin-bottom:6px;font-weight:600}
+.card p{font-size:14.5px;color:var(--text);opacity:.82}
+
+.steps{display:grid;gap:12px;counter-reset:s}
+.step{
+  display:flex;gap:14px;align-items:flex-start;
+  background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;
+}
+.step::before{
+  counter-increment:s;content:counter(s);
+  font-family:'IBM Plex Mono',ui-monospace,Menlo,Consolas,monospace;
+  flex:none;width:34px;height:34px;border-radius:8px;
+  display:flex;align-items:center;justify-content:center;
+  background:var(--teal);color:#062723;font-weight:600;
+}
+.step h3{font-size:15.5px;margin-bottom:2px}
+.step p{font-size:14px;color:var(--muted)}
+
+details{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:15px 18px;margin-bottom:10px}
+summary{cursor:pointer;font-weight:600;font-size:15px;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--teal);font-size:22px;line-height:1;flex:none}
+details[open] summary::after{content:"–"}
+details p{margin-top:10px;color:var(--muted);font-size:14.5px}
+
+.cta-band{
+  text-align:center;border:1px solid var(--line);border-radius:18px;
+  padding:32px 20px;background:linear-gradient(180deg,#143029,#0e1f1b);
+}
+.cta-band h2{margin-bottom:6px}
+.cta-band p{color:var(--muted);font-size:15px}
+
+/* disclosure + footer */
+.disclaimer{
+  margin-top:26px;padding:20px;border:1px solid var(--line);border-radius:12px;
+  background:#0a1411;color:var(--muted);font-size:12.5px;line-height:1.7;
+}
+.disclaimer strong{color:var(--sage)}
+.disclaimer p+p{margin-top:8px}
+footer{padding:26px 0 44px;text-align:center;color:#6c847a;font-size:12.5px}
+footer a{color:var(--teal);font-weight:600;text-decoration:none}
+
+@media(min-width:640px){
+  .grid{grid-template-columns:1fr 1fr}
+  .hero{padding-top:58px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap mono">
+    <span><span class="dot"></span>Educational content</span>
+    <span>Education only</span>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="wrap">
+    <img class="logo" src="https://iili.io/oTbNIyl.jpg" alt="NIFTY BANKNIFTY logo" width="108" height="108">
+    <h1>NIFTY BANKNIFTY</h1>
+    <p class="sub">Learn how to study the index market with simple explanations on charts, option chain and risk management.</p>
+    <div class="chips">
+      <span class="chip">Index Study</span>
+      <span class="chip">Option Chain Basics</span>
+      <span class="chip">Risk Management</span>
+    </div>
+    <a class="btn" href="https://t.me/+rVtz83ect0EwNmRl" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.9 4.3 18.7 19.5c-.2 1-.9 1.3-1.7.8l-4.8-3.6-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13 1.8 11.5c-1-.3-1-1 .2-1.5L20.4 3c.9-.3 1.6.2 1.5 1.3z"/></svg>
+      Join Telegram Channel
+    </a>
+    <p class="note">Free to join. Opens in the Telegram app.</p>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <h2>What you will learn</h2>
+      <p class="lead">Educational content for learners who want to understand Nifty and Bank Nifty better.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Chart reading</h3>
+          <p>Trend, candlesticks, support and resistance explained step by step.</p>
+        </div>
+        <div class="card">
+          <h3>Option chain basics</h3>
+          <p>Understand open interest, strike prices and expiry in plain language.</p>
+        </div>
+        <div class="card">
+          <h3>Market concepts</h3>
+          <p>Learn how events, news and volatility can affect index movement.</p>
+        </div>
+        <div class="card">
+          <h3>Risk management</h3>
+          <p>Stop-loss, position size and capital protection habits for every learner.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>How to join</h2>
+      <p class="lead">It takes less than a minute.</p>
+      <div class="steps">
+        <div class="step"><div><h3>Tap the join button</h3><p>Use the Join Telegram Channel button on this page.</p></div></div>
+        <div class="step"><div><h3>Open in Telegram</h3><p>Install Telegram first if you do not have the app.</p></div></div>
+        <div class="step"><div><h3>Tap Join</h3><p>Start reading the educational posts and updates.</p></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Questions</h2>
+      <p class="lead">Quick answers before you join.</p>
+      <details>
+        <summary>Is the channel free to join?</summary>
+        <p>Yes. Joining the Telegram channel is free.</p>
+      </details>
+      <details>
+        <summary>Do I need market experience?</summary>
+        <p>No. Content is shared in simple language, so beginners can follow along and learn step by step.</p>
+      </details>
+      <details>
+        <summary>Does the channel promise returns?</summary>
+        <p>No. All content is for education and information only. Returns are never guaranteed and every trade carries risk.</p>
+      </details>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="cta-band">
+        <h2>Start learning today</h2>
+        <p>Join the channel and build your index market knowledge one post at a time.</p>
+        <a class="btn" href="https://t.me/+rVtz83ect0EwNmRl" target="_blank" rel="noopener">Join Telegram Channel</a>
+      </div>
+
+      <div class="disclaimer" id="disclaimer">
+        <p><strong>Disclaimer:</strong> This page and the Telegram channel are for educational and informational purposes only. We do not provide guaranteed returns, assured profits or any investment advice. Trading in stocks, indices and derivatives is subject to market risk, and you may lose part or all of your capital.</p>
+        <p>Examples, levels or views shared are for learning and are not a recommendation to buy or sell any security. Past performance does not indicate future results. Please do your own research or consult a SEBI registered advisor before taking any financial decision.</p>
+        <p>We are not affiliated with Meta, Facebook, Instagram or Telegram. Telegram is a trademark of its respective owner.</p>
+      </div>
+
+      <div class="disclaimer" id="privacy">
+        <p><strong>Privacy:</strong> This page does not collect, store or sell any personal information such as name, phone number or email. When you tap the join button, you are taken to Telegram, and your use of Telegram is governed by Telegram's own terms and privacy policy.</p>
+        <p><strong>About this channel:</strong> NIFTY BANKNIFTY shares educational content about index market concepts. Nothing on this page is an offer, solicitation or advice to buy or sell any security.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 NIFTY BANKNIFTY. All rights reserved.</p>
+    <p style="margin-top:8px"><a href="#disclaimer">Disclaimer</a> &nbsp;|&nbsp; <a href="#privacy">Privacy</a></p>
+    <p style="margin-top:8px">Promoted By <a href="https://t.me/+3XoqJNLxYHswNTc1" target="_blank" rel="noopener">AD BUILD AGENCY</a></p>
+  </div>
+</footer>
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '3763321137139302');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=3763321137139302&ev=PageView&noscript=1"
+/></noscript>
+<!-- End Meta Pixel Code -->
+</body>
+</html>
